@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Rewards Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="purchases.html">Add Purchase</a>
+    </nav>
+    <div class="container">
+        <h1>Welcome, <span id="userName">Loading...</span>!</h1>
+        <div id="stats">
+            <div class="stat-box"><h3>Total Earned</h3><p id="totalEarned">₹0</p></div>
+            <div class="stat-box"><h3>Total Missed</h3><p id="totalMissed" class="missed">₹0</p></div>
+            <div class="stat-box"><h3>Optimization</h3><p id="optRate">0%</p></div>
+        </div>
+        <hr>
+        <h2>Recent Activity</h2>
+        <table width="100%" id="purchaseTable">
+            <tr>
+                <th>Merchant</th>
+                <th>Amount</th>
+                <th>Earned</th>
+                <th>Best Card</th>
+            </tr>
+            <!-- Data will be injected here by script.js -->
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
